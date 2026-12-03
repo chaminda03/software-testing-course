@@ -47,7 +47,7 @@ app.use(ensureSession);
 
 // Global users list (shared across sessions for login)
 let users = [
-  { id: 1, email: 'demo@techmart.com', password: 'demo123', name: 'Demo User' }
+  { id: 1, email: 'demo@techmart.com', password: 'TechMart#QA2026', name: 'Demo User' }
 ];
 
 // API Routes
