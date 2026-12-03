@@ -685,3 +685,14 @@ footer {
     flex-wrap: wrap;
   }
 }
+
+
+body::before {
+  content: "Demo store for QA testing practice. Not a real shop. Built for SCS Data Group test automation demo.";
+  display: block;
+  background: #fff3cd;
+  color: #664d03;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
